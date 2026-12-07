@@ -1,0 +1,90 @@
+.TextMotion_root__uGeqC {
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+    vertical-align: baseline;
+    white-space: nowrap;
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: center
+}
+
+.TextMotion_root__uGeqC[data-align=start] {
+    text-align: start
+}
+
+.TextMotion_root__uGeqC[data-align=end] {
+    text-align: end
+}
+
+.TextMotion_ruler__yIwDT {
+    display: inline-block;
+    width: max-content;
+    visibility: hidden;
+    pointer-events: none
+}
+
+.TextMotion_ruler__yIwDT:empty:before {
+    content: "​"
+}
+
+.TextMotion_hidden__XPyX0 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0
+}
+
+.TextMotion_paint__E3cTI {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    text-align: inherit;
+    transform: translateX(0);
+    will-change: var(--_TextMotion-layer-hint, transform)
+}
+
+.TextMotion_slot__Fkd_a {
+    transform: translateX(0)
+}
+
+.TextMotion_character__Er4gT,
+.TextMotion_slot__Fkd_a {
+    position: relative;
+    isolation: isolate;
+    display: inline-block;
+    white-space: pre;
+    vertical-align: baseline
+}
+
+.TextMotion_character__Er4gT {
+    transform-origin: center;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+    will-change: var(--_TextMotion-layer-hint, transform, filter)
+}
+
+.TextMotion_base__MTLUw {
+    display: inline-block
+}
+
+.TextMotion_surface__pwp_x {
+    display: inline-block;
+    position: relative
+}
+
+.TextMotion_tint__3YOQ6 {
+    position: absolute;
+    inset: 0;
+    opacity: 0
+}
+
+.TextMotion_character__Er4gT[data-tinted]>.TextMotion_surface__pwp_x>:is(.TextMotion_base__MTLUw, .TextMotion_tint__3YOQ6),
+.TextMotion_character__Er4gT[data-tinted]>:is(.TextMotion_base__MTLUw, .TextMotion_tint__3YOQ6) {
+    mix-blend-mode: plus-lighter;
+    will-change: opacity
+}
