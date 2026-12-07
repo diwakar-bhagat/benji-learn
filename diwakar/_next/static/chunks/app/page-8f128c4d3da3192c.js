@@ -1010,7 +1010,7 @@
                         }, {
                             label: "Elsewhere",
                             rows: ea
-                        }].filter(e => e.rows.length > 0),
+                        }].filter(() => !1),
                         H = R.flatMap(e => e.rows.flatMap(e => {
                             var t;
                             return [e, ...null !== (t = e.made) && void 0 !== t ? t : []]
